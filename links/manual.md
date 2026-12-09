@@ -5,7 +5,7 @@ parent: Links
 layout: post
 nav_exclude: false
 date: 2023-05-10
-last_modified_date: 2026-10-27
+last_modified_date: 2026-11-20
 ---
 
 Deep Truth: 
@@ -84,6 +84,7 @@ The discovery is part of the magic.
 - [Zane B. Stein](https://www.zanestein.com/)
 - [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu/hbase/index.html)
 - [Thnickels](https://thick-coins.net/#mint)
+- [alpo.ge](https://alpo.ge/)
 
 <!--
 https://web.gps.caltech.edu/~mbrown/2003EL61/index.html
