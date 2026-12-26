@@ -85,6 +85,7 @@ The discovery is part of the magic.
 - [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu/hbase/index.html)
 - [Thnickels](https://thick-coins.net/#mint)
 - [alpo.ge](https://alpo.ge/)
+- [Muppet Central](https://muppetcentral.com/)
 
 <!--
 https://web.gps.caltech.edu/~mbrown/2003EL61/index.html
